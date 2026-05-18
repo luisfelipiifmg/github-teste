@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://7tlanek0ui3g"]
+
+[ext_resource type="Script" uid="uid://cu6xn4j6nglt5" path="res://character_body_2d.gd" id="1_evvns"]
+[ext_resource type="Texture2D" uid="uid://yqaj7l8e56wq" path="res://300px-Epic_mario_by_squimpus.png" id="2_yq54j"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1ap6j"]
+font_size = 25
+
+[node name="Node2D" type="Node2D" unique_id=463246904]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=992566597]
+offset_left = -56.0
+offset_top = -11.0
+offset_right = 1181.0
+offset_bottom = 662.0
+color = Color(0.26408976, 0.19780236, 0.048019595, 1)
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=381084647]
+script = ExtResource("1_evvns")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=11849996]
+position = Vector2(500, 487)
+scale = Vector2(0.49333334, 1)
+texture = ExtResource("2_yq54j")
+
+[node name="Label" type="Label" parent="." unique_id=1277034967]
+offset_left = 7.0
+offset_top = 130.0
+offset_right = 999.0
+offset_bottom = 247.0
+text = "super mar io  nintendo  65 & knuckles featuring dante from the devil my cry series"
+label_settings = SubResource("LabelSettings_1ap6j")
